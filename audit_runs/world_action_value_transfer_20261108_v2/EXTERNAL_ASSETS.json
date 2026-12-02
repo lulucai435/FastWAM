@@ -1,0 +1,71 @@
+{
+  "scope": "Required assets for the eight-state GPU probe; the 12.04 GB checkpoint is intentionally excluded, while small stats and optional prototype reference are included.",
+  "assets": [
+    {
+      "name": "RoboTwin WAM checkpoint",
+      "path_in_original_environment": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384.pt",
+      "sha256": "776475b22566a791854ecf31cf3b50f25e7d8d94c343132ec16eb94994aa9e63",
+      "size_bytes": 12041813092,
+      "required_for": "eight-state smoke",
+      "source": "No verified downloadable source recorded in the frozen manifests. Obtain through the project's authorized model distribution and verify this SHA-256."
+    },
+    {
+      "name": "Wan T5 encoder weights (redirect_common_files=true)",
+      "path_in_original_environment": "/share/L202500128/ckpt/MemoryWAM/models/DiffSynth-Studio/Wan-Series-Converted-Safetensors/models_t5_umt5-xxl-enc-bf16.safetensors",
+      "size_bytes": 11361845432,
+      "required_for": "eight-state smoke",
+      "sha256": "not recorded in selected frozen manifest; verify from authorized source before use",
+      "source": "Required by frozen loader.py with common-file redirection enabled; no verified public download URL. Current original environment path was confirmed present by parent agent (stat only)."
+    },
+    {
+      "name": "Wan2.2 VAE weights (redirect_common_files=true)",
+      "path_in_original_environment": "/share/L202500128/ckpt/MemoryWAM/models/DiffSynth-Studio/Wan-Series-Converted-Safetensors/Wan2.2_VAE.safetensors",
+      "size_bytes": 1409401152,
+      "required_for": "eight-state smoke",
+      "sha256": "not recorded in selected frozen manifest; verify from authorized source before use",
+      "source": "Required by frozen loader.py with common-file redirection enabled; no verified public download URL. Current original environment path was confirmed present by parent agent (stat only)."
+    },
+    {
+      "name": "Wan2.1 T2V 1.3B tokenizer and text encoder files",
+      "path_in_original_environment": "/share/L202500128/ckpt/MemoryWAM/models/Wan-AI/Wan2.1-T2V-1.3B/google/umt5-xxl/",
+      "files": [
+        {"name":"special_tokens_map.json","size_bytes":6623},
+        {"name":"spiece.model","size_bytes":4548313},
+        {"name":"tokenizer.json","size_bytes":16837417},
+        {"name":"tokenizer_config.json","size_bytes":61728}
+      ],
+      "required_for": "eight-state smoke",
+      "source": "Required by frozen loader.py with common-file redirection enabled; no verified public download URL. Current original environment paths were confirmed present by parent agent (stat only)."
+    },
+    {
+      "name": "RoboTwin WAM dataset statistics",
+      "path_in_original_environment": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384_dataset_stats.json",
+      "sha256": "7a02c46cfc8c5e746c0afbe41fca73f723eda34cbc083f8ca54f76d8f7468095",
+      "included_in_package": "staging/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384_dataset_stats.json",
+      "source": "In the source workspace; included and verified against the probe MANIFEST SHA-256. No public download URL verified."
+    },
+    {
+      "name": "RoboTwin query prototype (optional follow-on analysis reference; not needed by this eight-state smoke)",
+      "path_in_original_environment": "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/results_v1/calibration_query_prototypes.pt",
+      "sha256": "1c29dd70bcb5c5d661267f9723ab26af52ea97d3dc4f0fa731976d4cf3e29f2e",
+      "included_in_package": "staging/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/results_v1/calibration_query_prototypes.pt",
+      "source": "Internal prior-run artifact; bundled as a small reference file; no external download source verified."
+    },
+    {
+      "name": "RobotWin runtime dependencies and assets",
+      "path_in_original_environment": "/data/code/FastWAM/data/robotwin_h64_assets/runtime_numpy126_v1, runtime_extra_deps_v1, runtime_deps_v1/rmbench_eval_deps",
+      "source": "Internal prepared environment assets. The worker prepends these directories to PYTHONPATH. No portable dependency lock or verified public source is declared by the run; obtain from authorized internal distribution."
+    },
+    {
+      "name": "Python environment",
+      "path_in_original_environment": "/data/code/FastWAM/.venv",
+      "source": "Original local environment is not packaged. Recreate from the frozen code's requirements/configuration after checking compatible CUDA, PyTorch, and compiled extensions; no complete lockfile was found in the selected run records."
+    },
+    {
+      "name": "External environment image",
+      "path_in_original_environment": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+      "source": "Image identifier pinned by the smoke job plan; requires authorized access to the originating container registry."
+    }
+  ],
+  "not_included": ["12.04 GB model checkpoint", "11.36 GB T5 encoder weights", "1.41 GB Wan2.2 VAE weights", "Wan tokenizer files", ".venv", "RobotWin runtime dependency directories", "compiled extension caches", "job logs", "SCO/AWS configuration", "credentials and tokens"]
+}

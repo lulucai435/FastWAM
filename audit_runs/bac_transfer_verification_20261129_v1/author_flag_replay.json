@@ -1,0 +1,365 @@
+{
+  "upstream_commit": "82029a6fb0573fd07f4b26088219b0eb5ccc5a67",
+  "git_blobs": {
+    "analysis/optimal_cache_scheduler.py": "938eb86175977fcb62a9a4c9fed7121160c00540",
+    "analysis/bu_block_selection.py": "381cd3ffd78e4e56b014f40a7a3b1def2d5ba1b9",
+    "core/diffusion_cache_wrapper.py": "30245f1f162e1454125a91d3f60c6f4813769aee"
+  },
+  "author_dp_branches_matched": 4500,
+  "author_bua_tasks_matched": 50,
+  "literal_10step_flags_checked": 45000,
+  "literal_step99_forced_branches": 4500,
+  "terminal_index_for_10step_adaptation": 9,
+  "by_task": {
+    "adjust_bottle": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 358
+    },
+    "beat_block_hammer": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 39,
+      "extra_at_terminal": 51,
+      "terminal_or_step2_control_calls": 360
+    },
+    "blocks_ranking_rgb": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 43,
+      "extra_at_terminal": 47,
+      "terminal_or_step2_control_calls": 356
+    },
+    "blocks_ranking_size": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 43,
+      "extra_at_terminal": 47,
+      "terminal_or_step2_control_calls": 356
+    },
+    "click_alarmclock": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 358
+    },
+    "click_bell": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 41,
+      "extra_at_terminal": 49,
+      "terminal_or_step2_control_calls": 359
+    },
+    "dump_bin_bigbin": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 45,
+      "extra_at_terminal": 45,
+      "terminal_or_step2_control_calls": 355
+    },
+    "grab_roller": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 46,
+      "extra_at_terminal": 44,
+      "terminal_or_step2_control_calls": 354
+    },
+    "handover_block": {
+      "pre_bua_calls": 291,
+      "existing_calls": 311,
+      "existing_terminal": 49,
+      "extra_at_terminal": 41,
+      "terminal_or_step2_control_calls": 352
+    },
+    "handover_mic": {
+      "pre_bua_calls": 291,
+      "existing_calls": 308,
+      "existing_terminal": 54,
+      "extra_at_terminal": 36,
+      "terminal_or_step2_control_calls": 344
+    },
+    "hanging_mug": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 51,
+      "extra_at_terminal": 39,
+      "terminal_or_step2_control_calls": 349
+    },
+    "lift_pot": {
+      "pre_bua_calls": 291,
+      "existing_calls": 311,
+      "existing_terminal": 46,
+      "extra_at_terminal": 44,
+      "terminal_or_step2_control_calls": 355
+    },
+    "move_can_pot": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 45,
+      "extra_at_terminal": 45,
+      "terminal_or_step2_control_calls": 354
+    },
+    "move_pillbottle_pad": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 41,
+      "extra_at_terminal": 49,
+      "terminal_or_step2_control_calls": 358
+    },
+    "move_playingcard_away": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 44,
+      "extra_at_terminal": 46,
+      "terminal_or_step2_control_calls": 356
+    },
+    "move_stapler_pad": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 45,
+      "extra_at_terminal": 45,
+      "terminal_or_step2_control_calls": 355
+    },
+    "open_laptop": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 41,
+      "extra_at_terminal": 49,
+      "terminal_or_step2_control_calls": 359
+    },
+    "open_microwave": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 43,
+      "extra_at_terminal": 47,
+      "terminal_or_step2_control_calls": 357
+    },
+    "pick_diverse_bottles": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 358
+    },
+    "pick_dual_bottles": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 46,
+      "extra_at_terminal": 44,
+      "terminal_or_step2_control_calls": 354
+    },
+    "place_a2b_left": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 47,
+      "extra_at_terminal": 43,
+      "terminal_or_step2_control_calls": 352
+    },
+    "place_a2b_right": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 357
+    },
+    "place_bread_basket": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 44,
+      "extra_at_terminal": 46,
+      "terminal_or_step2_control_calls": 356
+    },
+    "place_bread_skillet": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 46,
+      "extra_at_terminal": 44,
+      "terminal_or_step2_control_calls": 353
+    },
+    "place_burger_fries": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 52,
+      "extra_at_terminal": 38,
+      "terminal_or_step2_control_calls": 347
+    },
+    "place_can_basket": {
+      "pre_bua_calls": 291,
+      "existing_calls": 311,
+      "existing_terminal": 39,
+      "extra_at_terminal": 51,
+      "terminal_or_step2_control_calls": 362
+    },
+    "place_cans_plasticbox": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 48,
+      "extra_at_terminal": 42,
+      "terminal_or_step2_control_calls": 351
+    },
+    "place_container_plate": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 358
+    },
+    "place_dual_shoes": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 44,
+      "extra_at_terminal": 46,
+      "terminal_or_step2_control_calls": 356
+    },
+    "place_empty_cup": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 357
+    },
+    "place_fan": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 45,
+      "extra_at_terminal": 45,
+      "terminal_or_step2_control_calls": 355
+    },
+    "place_mouse_pad": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 40,
+      "extra_at_terminal": 50,
+      "terminal_or_step2_control_calls": 360
+    },
+    "place_object_basket": {
+      "pre_bua_calls": 291,
+      "existing_calls": 311,
+      "existing_terminal": 43,
+      "extra_at_terminal": 47,
+      "terminal_or_step2_control_calls": 358
+    },
+    "place_object_scale": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 43,
+      "extra_at_terminal": 47,
+      "terminal_or_step2_control_calls": 357
+    },
+    "place_object_stand": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 358
+    },
+    "place_phone_stand": {
+      "pre_bua_calls": 291,
+      "existing_calls": 308,
+      "existing_terminal": 44,
+      "extra_at_terminal": 46,
+      "terminal_or_step2_control_calls": 354
+    },
+    "place_shoe": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 38,
+      "extra_at_terminal": 52,
+      "terminal_or_step2_control_calls": 362
+    },
+    "press_stapler": {
+      "pre_bua_calls": 291,
+      "existing_calls": 311,
+      "existing_terminal": 43,
+      "extra_at_terminal": 47,
+      "terminal_or_step2_control_calls": 358
+    },
+    "put_bottles_dustbin": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 52,
+      "extra_at_terminal": 38,
+      "terminal_or_step2_control_calls": 347
+    },
+    "put_object_cabinet": {
+      "pre_bua_calls": 291,
+      "existing_calls": 311,
+      "existing_terminal": 43,
+      "extra_at_terminal": 47,
+      "terminal_or_step2_control_calls": 358
+    },
+    "rotate_qrcode": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 41,
+      "extra_at_terminal": 49,
+      "terminal_or_step2_control_calls": 359
+    },
+    "scan_object": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 41,
+      "extra_at_terminal": 49,
+      "terminal_or_step2_control_calls": 359
+    },
+    "shake_bottle": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 47,
+      "extra_at_terminal": 43,
+      "terminal_or_step2_control_calls": 352
+    },
+    "shake_bottle_horizontally": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 49,
+      "extra_at_terminal": 41,
+      "terminal_or_step2_control_calls": 351
+    },
+    "stack_blocks_three": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 40,
+      "extra_at_terminal": 50,
+      "terminal_or_step2_control_calls": 359
+    },
+    "stack_blocks_two": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 47,
+      "extra_at_terminal": 43,
+      "terminal_or_step2_control_calls": 352
+    },
+    "stack_bowls_three": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 45,
+      "extra_at_terminal": 45,
+      "terminal_or_step2_control_calls": 354
+    },
+    "stack_bowls_two": {
+      "pre_bua_calls": 291,
+      "existing_calls": 309,
+      "existing_terminal": 47,
+      "extra_at_terminal": 43,
+      "terminal_or_step2_control_calls": 352
+    },
+    "stamp_seal": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 358
+    },
+    "turn_switch": {
+      "pre_bua_calls": 291,
+      "existing_calls": 310,
+      "existing_terminal": 42,
+      "extra_at_terminal": 48,
+      "terminal_or_step2_control_calls": 358
+    }
+  }
+}
